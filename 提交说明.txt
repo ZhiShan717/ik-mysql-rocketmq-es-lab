@@ -1,0 +1,17 @@
+本次作业提交说明
+Git仓库：https://github.com/ZhiShan717/ik-mysql-rocketmq-es-lab
+整体报告：IK分词与菜品异步同步实验报告.docx
+源代码：src/main/java；SQL与配置：src/main/resources、config、docker-compose.yml、pom.xml。
+复现步骤：README.md；安装、Topic创建、构建启动和验证脚本：scripts。
+题目及提交栏原文：任务原文.txt；全部可编辑转录：截图文字汇总.txt。
+
+平台必交截图：按顺序上传以下四图（可多选）：
+截图/题一_IK分词与词典/01_默认词典_ik_smart.png
+截图/题一_IK分词与词典/02_默认词典_ik_max_word.png
+截图/题一_IK分词与词典/03_自定义词典_ik_smart.png
+截图/题一_IK分词与词典/04_自定义词典_ik_max_word.png
+
+题二补充截图：截图/题二_异步同步/05_新增修改与失败重试后的ES文档.png
+题二完整四阶段响应、MySQL独立查询、真实应用日志：验证日志目录。
+提交时可上传整体ZIP及Word报告；若平台仅提供图片栏，上传四张必交IK图。
+运行验证完成后清理本次临时服务、缓存和中间文件；已保留全部源文件、报告与真实证据。

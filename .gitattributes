@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.java text eol=lf
+*.sh text eol=lf
+*.py text eol=lf
+*.http text eol=lf
+*.dic text eol=lf
+*.png binary
+*.docx binary
+# Preserve raw command output, including intentional trailing spaces.
+验证日志/*.txt -whitespace

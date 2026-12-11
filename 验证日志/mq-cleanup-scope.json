@@ -1,0 +1,117 @@
+{
+  "capturedAtUTC": "2026-12-11T05:21:22.436854+00:00",
+  "collection": "Only command help, topic-route/consumer-connection queries and exact task metadata/log filtering; no delete/update commands executed.",
+  "taskTopic": "DishSyncLab20261211_R1",
+  "taskGroup": "DishSyncConsumer20261211_R1",
+  "taskRetryTopic": "%RETRY%DishSyncConsumer20261211_R1",
+  "commands": {
+    "deleteTopicHelp": {
+      "exitCode": 1,
+      "stdout": "usage: mqadmin deleteTopic -c <arg> [-h] [-n <arg>] -t <arg>\n -c,--clusterName <arg>   delete topic from which cluster\n -h,--help                Print help\n -n,--namesrvAddr <arg>   Name server address list, eg: '192.168.0.1:9876;192.168.0.2:9876'\n -t,--topic <arg>         topic name",
+      "stderr": "Missing required options: t, c"
+    },
+    "deleteSubGroupHelp": {
+      "exitCode": 1,
+      "stdout": "usage: mqadmin deleteSubGroup [-b <arg>] [-c <arg>] -g <arg> [-h] [-n <arg>] [-r <arg>]\n -b,--brokerAddr <arg>     delete subscription group from which broker\n -c,--clusterName <arg>    delete subscription group from which cluster\n -g,--groupName <arg>      subscription group name\n -h,--help                 Print help\n -n,--namesrvAddr <arg>    Name server address list, eg: '192.168.0.1:9876;192.168.0.2:9876'\n -r,--removeOffset <arg>   remove offset",
+      "stderr": "Missing required option: g"
+    },
+    "topicRoute": {
+      "exitCode": 0,
+      "stdout": "{\n\t\"brokerDatas\":[\n\t\t{\n\t\t\t\"brokerAddrs\":{0:\"172.30.82.12:10911\"\n\t\t\t},\n\t\t\t\"brokerName\":\"broker-a\",\n\t\t\t\"cluster\":\"LocalRocketMQCluster\",\n\t\t\t\"enableActingMaster\":false\n\t\t}\n\t],\n\t\"filterServerTable\":{},\n\t\"queueDatas\":[\n\t\t{\n\t\t\t\"brokerName\":\"broker-a\",\n\t\t\t\"perm\":6,\n\t\t\t\"readQueueNums\":4,\n\t\t\t\"topicSysFlag\":0,\n\t\t\t\"writeQueueNums\":4\n\t\t}\n\t]\n}",
+      "stderr": ""
+    },
+    "retryRoute": {
+      "exitCode": 0,
+      "stdout": "{\n\t\"brokerDatas\":[\n\t\t{\n\t\t\t\"brokerAddrs\":{0:\"172.30.82.12:10911\"\n\t\t\t},\n\t\t\t\"brokerName\":\"broker-a\",\n\t\t\t\"cluster\":\"LocalRocketMQCluster\",\n\t\t\t\"enableActingMaster\":false\n\t\t}\n\t],\n\t\"filterServerTable\":{},\n\t\"queueDatas\":[\n\t\t{\n\t\t\t\"brokerName\":\"broker-a\",\n\t\t\t\"perm\":6,\n\t\t\t\"readQueueNums\":1,\n\t\t\t\"topicSysFlag\":0,\n\t\t\t\"writeQueueNums\":1\n\t\t}\n\t]\n}",
+      "stderr": ""
+    },
+    "consumerConnection": {
+      "exitCode": 0,
+      "stdout": "#ClientId                            #ClientAddr            #Language  #Version\n10.255.255.254@7435#732278067674     172.30.82.1:43872      JAVA       V5_3_2\n\nBelow is subscription:\n#Topic               #SubExpression\nDishSyncLab20261211_R1 *\n%RETRY%DishSyncConsumer20261211_R1 *\n\nConsumeType: CONSUME_PASSIVELY\nMessageModel: CLUSTERING\nConsumeFromWhere: CONSUME_FROM_FIRST_OFFSET",
+      "stderr": ""
+    }
+  },
+  "exactBrokerConfigEntries": {
+    "topics.json": {
+      "entries": {
+        "DishSyncLab20261211_R1": {
+          "attributes": {},
+          "order": false,
+          "perm": 6,
+          "readQueueNums": 4,
+          "topicFilterType": "SINGLE_TAG",
+          "topicName": "DishSyncLab20261211_R1",
+          "topicSysFlag": 0,
+          "writeQueueNums": 4
+        },
+        "%RETRY%DishSyncConsumer20261211_R1": {
+          "attributes": {},
+          "order": false,
+          "perm": 6,
+          "readQueueNums": 1,
+          "topicFilterType": "SINGLE_TAG",
+          "topicName": "%RETRY%DishSyncConsumer20261211_R1",
+          "topicSysFlag": 0,
+          "writeQueueNums": 1
+        },
+        "%DLQ%DishSyncConsumer20261211_R1": null
+      },
+      "dataVersion": {
+        "counter": 17,
+        "stateVersion": 0,
+        "timestamp": 1796966087931
+      }
+    },
+    "subscriptionGroup.json": {
+      "entries": {
+        "DishSyncConsumer20261211_R1": {
+          "attributes": {},
+          "brokerId": 0,
+          "consumeBroadcastEnable": true,
+          "consumeEnable": true,
+          "consumeFromMinEnable": true,
+          "consumeMessageOrderly": false,
+          "consumeTimeoutMinute": 15,
+          "groupName": "DishSyncConsumer20261211_R1",
+          "groupRetryPolicy": {
+            "type": "CUSTOMIZED"
+          },
+          "groupSysFlag": 0,
+          "notifyConsumerIdsChangedEnable": true,
+          "retryMaxTimes": 16,
+          "retryQueueNums": 1,
+          "whichBrokerWhenConsumeSlowly": 1
+        }
+      },
+      "dataVersion": {
+        "counter": 9,
+        "stateVersion": 0,
+        "timestamp": 1796966087899
+      }
+    }
+  },
+  "selectedBrokerCreationOrRegistrationLogLines": [
+    "2026-12-11 13:13:49 INFO AdminBrokerThread_6 - create new topic [TopicConfig [topicName=DishSyncLab20261211_R1, readQueueNums=4, writeQueueNums=4, perm=RW-, topicFilterType=SINGLE_TAG, topicSysFlag=0, order=false, attributes={}]]",
+    "2026-12-11 13:14:47 INFO HeartbeatThread_5 - create new topic TopicConfig [topicName=%RETRY%DishSyncConsumer20261211_R1, readQueueNums=1, writeQueueNums=1, perm=RW-, topicFilterType=SINGLE_TAG, topicSysFlag=0, order=false, attributes={}]",
+    "2026-12-11 13:14:47 INFO HeartbeatThread_5 - subscription changed, add new topic, group: DishSyncConsumer20261211_R1 SubscriptionData [classFilterMode=false, topic=%RETRY%DishSyncConsumer20261211_R1, subString=*, tagsSet=[], codeSet=[], subVersion=1796966085898, expressionType=TAG]",
+    "2026-12-11 13:14:47 INFO HeartbeatThread_5 - subscription changed, add new topic, group: DishSyncConsumer20261211_R1 SubscriptionData [classFilterMode=false, topic=DishSyncLab20261211_R1, subString=*, tagsSet=[], codeSet=[], subVersion=1796966081077, expressionType=TAG]",
+    "2026-12-11 13:14:47 INFO HeartbeatThread_5 - ClientManageProcessor: registerConsumer info changed, SDK address=172.30.82.1:43872, consumerData=ConsumerData [groupName=DishSyncConsumer20261211_R1, consumeType=CONSUME_PASSIVELY, messageModel=CLUSTERING, consumeFromWhere=CONSUME_FROM_FIRST_OFFSET, unitMode=false, subscriptionDataSet=[SubscriptionData [classFilterMode=false, topic=%RETRY%DishSyncConsumer20261211_R1, subString=*, tagsSet=[], codeSet=[], subVersion=1796966085898, expressionType=TAG], SubscriptionData [classFilterMode=false, topic=DishSyncLab20261211_R1, subString=*, tagsSet=[], codeSet=[], subVersion=1796966081077, expressionType=TAG]]]",
+    "2026-12-11 13:14:47 INFO HeartbeatThread_5 - auto create a subscription group, SubscriptionGroupConfig{groupName=DishSyncConsumer20261211_R1, consumeEnable=true, consumeFromMinEnable=true, consumeBroadcastEnable=true, consumeMessageOrderly=false, retryQueueNums=1, retryMaxTimes=16, groupRetryPolicy=GroupRetryPolicy{type=CUSTOMIZED, exponentialRetryPolicy=null, customizedRetryPolicy=null}, brokerId=0, whichBrokerWhenConsumeSlowly=1, notifyConsumerIdsChangedEnable=true, groupSysFlag=0, consumeTimeoutMinute=15, subscriptionDataSet=null, attributes={}}"
+  ],
+  "logQueryExitCode": 0,
+  "helpExitCodeNote": "MQAdmin prints usage then exits 1 when -h is invoked without required deletion arguments. Neither deletion was executed.",
+  "cleanupPlanning": {
+    "requiresApplicationStoppedFirst": true,
+    "cluster": "LocalRocketMQCluster",
+    "nameServer": "172.30.82.11:9876",
+    "broker": "172.30.82.12:10911",
+    "exactCandidateTopicNames": [
+      "DishSyncLab20261211_R1",
+      "%RETRY%DishSyncConsumer20261211_R1"
+    ],
+    "exactCandidateConsumerGroup": "DishSyncConsumer20261211_R1",
+    "deadLetterTopicPresent": false,
+    "provenance": "The exact task topic was guarded against pre-existence by topic.sh and broker.log records its creation on 2026-12-11 13:13:49. Broker.log explicitly records automatic creation of DishSyncConsumer20261211_R1 and its retry topic at 13:14:47. The live PID7435 connection subscribes to the exact task topic and retry topic. The exact consumer group is present in the broker configuration.",
+    "noDeleteOrUpdateExecutedByAudit": true
+  }
+}

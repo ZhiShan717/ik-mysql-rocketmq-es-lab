@@ -1,0 +1,97 @@
+{
+  "image": "docker.elastic.co/kibana/kibana:8.17.0",
+  "officialRegistry": "https://docker.elastic.co",
+  "platform": "linux/amd64",
+  "officialIndexDigest": "sha256:c773dc5a40b1739d7db6e559844ed45db08f15a25e0b66e00c176e3a1f6ace7e",
+  "officialAMD64ManifestDigest": "sha256:15884572fc31df5c6b5fd1bdae2b5a0b331738ac094a9b36cd529151d9c8f167",
+  "officialConfigDigest": "sha256:2864ddd9e1062ec37dac4bdeff2bf6948550a47fa1b933ef10bd3622b9c0e6f9",
+  "layers": [
+    {
+      "compressedDigest": "sha256:e7894aa63b6b441f711d543f0bd9f3584e66c7aac167b2f7ceac4bab2a89ca48",
+      "compressedBytes": 29917216,
+      "uncompressedDiffID": "sha256:fffe76c64ef2dee2d80a8bb3ad13d65d596d04a45510b1956a976a69215dae92"
+    },
+    {
+      "compressedDigest": "sha256:e6e9b664c8c62f0bfc1ce0e510cf7ed11070c69d5528e77b6dad2ae2d7f6a0ac",
+      "compressedBytes": 11358210,
+      "uncompressedDiffID": "sha256:35969125754ce51c9d9606ddf62b73e840fc7af7cef03e4ba448c165084fffa7"
+    },
+    {
+      "compressedDigest": "sha256:ecc21f6b622a28af9a36f6a84ff1608b8bbd9e507123456c43908d02776f2a4e",
+      "compressedBytes": 358338317,
+      "uncompressedDiffID": "sha256:e37117f8f5b57959c3ad6f17faf3712a9fab4f7d21d0a93d3a4eb007d492da96"
+    },
+    {
+      "compressedDigest": "sha256:f2b27481e8b18efd03b4aa76b3e7600460c88e8c51ec3c6de889deaffa74684a",
+      "compressedBytes": 9739,
+      "uncompressedDiffID": "sha256:d17311b0b8e0dfe3edb1ccdce73ab0ddb007520d8b3f8b10318f4f0d070fff2a"
+    },
+    {
+      "compressedDigest": "sha256:adfa6d0c6437383d6cc27cd976f6ba9d9fe2e44ee3c43fb171afc08bbf97a580",
+      "compressedBytes": 17712217,
+      "uncompressedDiffID": "sha256:740515ba929ad0e4332c3c2a624e1d847c127e5c71b553fbaa9b0057d5fb1e54"
+    },
+    {
+      "compressedDigest": "sha256:ed2ac883e03f3772c75757dc23e4f44cdc30ed945fb9bb7d1209eae61e37674d",
+      "compressedBytes": 5616,
+      "uncompressedDiffID": "sha256:7b634c44d5d2cfb8107f5ad77547e6a5b9e988376f16559621aeefa53cc86c6a"
+    },
+    {
+      "compressedDigest": "sha256:4ca545ee6d5db5c1170386eeb39b2ffe3bd46e5d4a73a9acbebc805f19607eb3",
+      "compressedBytes": 42,
+      "uncompressedDiffID": "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+    },
+    {
+      "compressedDigest": "sha256:910aa07d8c20d1e81e7b3160a2dd260a75ebd183f34fd0ecf070a7dbbcbc36d4",
+      "compressedBytes": 145,
+      "uncompressedDiffID": "sha256:82b927499cfdb23aa5521ea2535eaf5831ba1dca974d42f2cf794f3959123b04"
+    },
+    {
+      "compressedDigest": "sha256:491c263944021a9300e7f49515a182174e410b70b59d19541b9a4e0d76804683",
+      "compressedBytes": 406,
+      "uncompressedDiffID": "sha256:184b763e9365ad56f5b0d4247b132aec3cbd33911c6a02a405276975025d2b6d"
+    },
+    {
+      "compressedDigest": "sha256:8bb0ec9614e7a706dc8ffa74b11b1690898cbe8457cf0f2d119e99fc0c15abd2",
+      "compressedBytes": 4877,
+      "uncompressedDiffID": "sha256:9d47e0ba7ef55c29cdc1985d582c04c43f5c1168f498981151a59f23394f617b"
+    },
+    {
+      "compressedDigest": "sha256:69cbf59608d01cd44af53d03cf9dc1c634a4a1c01f49b2c85d4842eb0430cdae",
+      "compressedBytes": 157,
+      "uncompressedDiffID": "sha256:1c5c0c58e460e8d2e18692577a255141a77e147d64c3fd02934c4cc6703cba7d"
+    },
+    {
+      "compressedDigest": "sha256:abab7bfb2278fb6e410d2f2f5c2d585b162f994de4ebfceca333ace777381d8f",
+      "compressedBytes": 197470,
+      "uncompressedDiffID": "sha256:89ea4c84a6f040e99376982061ce0b13503f651a3c7857d72910cc42afebb6d0"
+    },
+    {
+      "compressedDigest": "sha256:bd1bf47182e1f545272d32de8b32200c47a3e04e1a10c12139c7f05d869796e0",
+      "compressedBytes": 3200,
+      "uncompressedDiffID": "sha256:db4f5e15b30da0603bef976da57974aa29555e96137dc630fe722fb4d71a7893"
+    }
+  ],
+  "verifiedConfigFields": [
+    "Env",
+    "Cmd",
+    "Entrypoint",
+    "User",
+    "WorkingDir",
+    "ExposedPorts",
+    "Labels"
+  ],
+  "officialConfigVolumes": null,
+  "currentDockerImageID": "sha256:efffd18840ce5f2caa0d59041612cb6f09e8c476a5eb8f871681d8f54e905201",
+  "verification": {
+    "currentRegistryIndexSHA256Matches": true,
+    "platformManifestSHA256Matches": true,
+    "originalConfigSHA256Matches": true,
+    "allCompressedLayerSHA256VerifiedDuringDownload": true,
+    "allUncompressedLayerDiffIDsVerifiedDuringArchiveCreation": true,
+    "currentDockerRootfsDiffIDsMatch": true,
+    "currentDockerConfigurationFieldsMatch": true,
+    "currentDockerPlatformMatches": true
+  },
+  "importNote": "Official registry content was imported using a verified Docker archive. Docker 29 archive import creates a local descriptor digest; the local image ID is not asserted to equal the official registry manifest digest."
+}

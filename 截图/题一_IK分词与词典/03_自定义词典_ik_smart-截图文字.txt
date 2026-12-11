@@ -1,0 +1,27 @@
+页面：http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求编辑区（截图可见）：
+POST _analyze?filter_path=tokens.token
+{
+  "text": [
+    "宫保鸡丁",
+    "螺蛳粉"
+  ],
+  "analyzer": "ik_smart"
+}
+
+
+响应编辑区（截图可见）：
+{
+  "tokens": [
+    {
+      "token": "宫保"
+    },
+    {
+      "token": "鸡丁"
+    },
+    {
+      "token": "螺蛳粉"
+    }
+  ]
+}

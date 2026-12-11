@@ -1,0 +1,65 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::               (v2.7.18)
+
+2026-12-11 13:14:20.247  INFO 7435 --- [           main] com.example.iksync.SyncApplication       : Starting SyncApplication v1.0.0 using Java 21.0.13.1 on Z with PID 7435 (/mnt/c/Users/34639/Desktop/codework/IK分词与菜品异步同步作业/target/app.jar started by root in /mnt/c/Users/34639/Desktop/codework/IK分词与菜品异步同步作业)
+2026-12-11 13:14:20.301  INFO 7435 --- [           main] com.example.iksync.SyncApplication       : No active profile set, falling back to 1 default profile: "default"
+2026-12-11 13:14:32.149  INFO 7435 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port(s): 18086 (http)
+2026-12-11 13:14:32.209  INFO 7435 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-11 13:14:32.212  INFO 7435 --- [           main] org.apache.catalina.core.StandardEngine  : Starting Servlet engine: [Apache Tomcat/9.0.83]
+2026-12-11 13:14:32.762  INFO 7435 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-11 13:14:32.764  INFO 7435 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 11629 ms
+2026-12-11 13:14:33.623  INFO 7435 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-11 13:14:35.924  INFO 7435 --- [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-11 13:14:48.046  INFO 7435 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port(s): 18086 (http) with context path ''
+2026-12-11 13:14:48.098  INFO 7435 --- [           main] com.example.iksync.SyncApplication       : Started SyncApplication in 33.978 seconds (JVM running for 39.416)
+2026-12-11 13:14:50.179  INFO 7435 --- [io-18086-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-11 13:14:50.181  INFO 7435 --- [io-18086-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-11 13:14:50.185  INFO 7435 --- [io-18086-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-11 13:15:58.113  INFO 7435 --- [   scheduling-1] com.example.iksync.OutboxPublisher       : OUTBOX SENT eventId=04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3 dishId=SYNC-20261211_R1 version=1 msgId=AC1400011D0B5CB0D902365852BF0000
+2026-12-11 13:15:58.578  INFO 7435 --- [er20261211_R1_1] com.example.iksync.DishSyncConsumer      : SYNC source=MQ outcome=APPLIED dishId=SYNC-20261211_R1 msgId=AC1400011D0B5CB0D902365852BF0000 reconsumeTimes=0 dbVersion=1 esHttpStatus=201
+2026-12-11 13:16:00.130  INFO 7435 --- [   scheduling-1] com.example.iksync.OutboxPublisher       : OUTBOX SENT eventId=db4a2b17-5968-4867-982d-3c2dd285d448 dishId=SYNC-20261211_R1 version=2 msgId=AC1400011D0B5CB0D90236585AF80001
+2026-12-11 13:16:00.561  INFO 7435 --- [er20261211_R1_2] com.example.iksync.DishSyncConsumer      : SYNC source=MQ outcome=APPLIED dishId=SYNC-20261211_R1 msgId=AC1400011D0B5CB0D90236585AF80001 reconsumeTimes=0 dbVersion=2 esHttpStatus=200
+2026-12-11 13:16:28.230  INFO 7435 --- [   scheduling-1] com.example.iksync.OutboxPublisher       : OUTBOX SENT eventId=28f37c05-7a92-46cb-ae9c-1fecf2efd4fb dishId=RETRY-20261211_R1 version=1 msgId=AC1400011D0B5CB0D9023658C8BE0002
+2026-12-11 13:16:28.259  INFO 7435 --- [er20261211_R1_1] com.example.iksync.DishSyncConsumer      : SYNC source=MQ outcome=FAILED dishId=RETRY-20261211_R1 msgId=AC1400011D0B5CB0D9023658C8BE0002 reconsumeTimes=0 dbVersion=1 esHttpStatus=403
+2026-12-11 13:16:28.278  WARN 7435 --- [er20261211_R1_1] a.r.s.s.DefaultRocketMQListenerContainer : consume message failed. messageId:AC1400011D0B5CB0D9023658C8BE0002, topic:DishSyncLab20261211_R1, reconsumeTimes:0
+
+java.lang.IllegalStateException: Dish sync failed; request RocketMQ redelivery
+	at com.example.iksync.DishSyncConsumer.onMessage(DishSyncConsumer.java:70) ~[classes!/:1.0.0]
+	at com.example.iksync.DishSyncConsumer.onMessage(DishSyncConsumer.java:15) ~[classes!/:1.0.0]
+	at org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer.handleMessage(DefaultRocketMQListenerContainer.java:474) ~[rocketmq-spring-boot-2.3.4.jar!/:2.3.4]
+	at org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer$DefaultMessageListenerConcurrently.consumeMessage(DefaultRocketMQListenerContainer.java:433) ~[rocketmq-spring-boot-2.3.4.jar!/:2.3.4]
+	at org.apache.rocketmq.client.impl.consumer.ConsumeMessageConcurrentlyService$ConsumeRequest.run(ConsumeMessageConcurrentlyService.java:411) ~[rocketmq-client-5.3.2.jar!/:5.3.2]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: java.lang.IllegalStateException: ES HTTP 403: {"error":{"root_cause":[{"type":"cluster_block_exception","reason":"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];"}],"type":"cluster_block_exception","reason":"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];"},"status":403}
+	at com.example.iksync.DishSyncConsumer.onMessage(DishSyncConsumer.java:59) ~[classes!/:1.0.0]
+	... 9 common frames omitted
+
+2026-12-11 13:16:38.359  INFO 7435 --- [er20261211_R1_2] com.example.iksync.DishSyncConsumer      : SYNC source=MQ outcome=FAILED dishId=RETRY-20261211_R1 msgId=AC1400011D0B5CB0D9023658C8BE0002 reconsumeTimes=1 dbVersion=1 esHttpStatus=403
+2026-12-11 13:16:38.364  WARN 7435 --- [er20261211_R1_2] a.r.s.s.DefaultRocketMQListenerContainer : consume message failed. messageId:AC1400011D0B5CB0D9023658C8BE0002, topic:DishSyncLab20261211_R1, reconsumeTimes:1
+
+java.lang.IllegalStateException: Dish sync failed; request RocketMQ redelivery
+	at com.example.iksync.DishSyncConsumer.onMessage(DishSyncConsumer.java:70) ~[classes!/:1.0.0]
+	at com.example.iksync.DishSyncConsumer.onMessage(DishSyncConsumer.java:15) ~[classes!/:1.0.0]
+	at org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer.handleMessage(DefaultRocketMQListenerContainer.java:474) ~[rocketmq-spring-boot-2.3.4.jar!/:2.3.4]
+	at org.apache.rocketmq.spring.support.DefaultRocketMQListenerContainer$DefaultMessageListenerConcurrently.consumeMessage(DefaultRocketMQListenerContainer.java:433) ~[rocketmq-spring-boot-2.3.4.jar!/:2.3.4]
+	at org.apache.rocketmq.client.impl.consumer.ConsumeMessageConcurrentlyService$ConsumeRequest.run(ConsumeMessageConcurrentlyService.java:411) ~[rocketmq-client-5.3.2.jar!/:5.3.2]
+	at java.base/java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:572) ~[na:na]
+	at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144) ~[na:na]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642) ~[na:na]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+Caused by: java.lang.IllegalStateException: ES HTTP 403: {"error":{"root_cause":[{"type":"cluster_block_exception","reason":"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];"}],"type":"cluster_block_exception","reason":"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];"},"status":403}
+	at com.example.iksync.DishSyncConsumer.onMessage(DishSyncConsumer.java:59) ~[classes!/:1.0.0]
+	... 9 common frames omitted
+
+2026-12-11 13:17:08.589  INFO 7435 --- [er20261211_R1_1] com.example.iksync.DishSyncConsumer      : SYNC source=MQ outcome=APPLIED dishId=RETRY-20261211_R1 msgId=AC1400011D0B5CB0D9023658C8BE0002 reconsumeTimes=2 dbVersion=1 esHttpStatus=201

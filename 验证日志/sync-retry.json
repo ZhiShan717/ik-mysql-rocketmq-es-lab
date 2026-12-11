@@ -1,0 +1,3616 @@
+{
+  "phase": "retry",
+  "runId": "20261211_R1",
+  "baseUrl": "http://127.0.0.1:18086",
+  "status": "passed",
+  "checks": {
+    "dishId": "RETRY-20261211_R1",
+    "state": {
+      "dish": {
+        "id": "RETRY-20261211_R1",
+        "name": "青椒鸡丁",
+        "category": "川菜",
+        "price": 26.0,
+        "sales": 30,
+        "status": "可售",
+        "version": 1
+      },
+      "outbox": [
+        {
+          "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+          "dishId": "RETRY-20261211_R1",
+          "dishVersion": 1,
+          "status": "SENT",
+          "attempts": 1,
+          "nextRetryAt": "2026-12-11T05:16:27.689",
+          "lastError": null,
+          "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+          "queueId": 3,
+          "queueOffset": 0
+        }
+      ],
+      "attempts": [
+        {
+          "attemptId": 3,
+          "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+          "dishId": "RETRY-20261211_R1",
+          "source": "MQ",
+          "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+          "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+          "topic": "DishSyncLab20261211_R1",
+          "queueId": 3,
+          "queueOffset": 0,
+          "reconsumeTimes": 0,
+          "dbVersion": 1,
+          "esHttpStatus": 403,
+          "outcome": "FAILED",
+          "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+          "atMillis": 1796966188257
+        },
+        {
+          "attemptId": 4,
+          "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+          "dishId": "RETRY-20261211_R1",
+          "source": "MQ",
+          "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+          "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+          "topic": "DishSyncLab20261211_R1",
+          "queueId": 0,
+          "queueOffset": 0,
+          "reconsumeTimes": 1,
+          "dbVersion": 1,
+          "esHttpStatus": 403,
+          "outcome": "FAILED",
+          "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+          "atMillis": 1796966198355
+        },
+        {
+          "attemptId": 5,
+          "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+          "dishId": "RETRY-20261211_R1",
+          "source": "MQ",
+          "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+          "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+          "topic": "DishSyncLab20261211_R1",
+          "queueId": 0,
+          "queueOffset": 1,
+          "reconsumeTimes": 2,
+          "dbVersion": 1,
+          "esHttpStatus": 201,
+          "outcome": "APPLIED",
+          "error": null,
+          "atMillis": 1796966228585
+        }
+      ],
+      "es": {
+        "httpStatus": 200,
+        "body": {
+          "_index": "dish_sync",
+          "_id": "RETRY-20261211_R1",
+          "_version": 1,
+          "_seq_no": 2,
+          "_primary_term": 1,
+          "found": true,
+          "_source": {
+            "id": "RETRY-20261211_R1",
+            "name": "青椒鸡丁",
+            "category": "川菜",
+            "price": 26.0,
+            "sales": 30,
+            "status": "可售",
+            "version": 1
+          }
+        }
+      }
+    },
+    "matchedFailure": {
+      "attemptId": 3,
+      "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+      "dishId": "RETRY-20261211_R1",
+      "source": "MQ",
+      "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+      "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+      "topic": "DishSyncLab20261211_R1",
+      "queueId": 3,
+      "queueOffset": 0,
+      "reconsumeTimes": 0,
+      "dbVersion": 1,
+      "esHttpStatus": 403,
+      "outcome": "FAILED",
+      "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+      "atMillis": 1796966188257
+    },
+    "matchedSuccess": {
+      "attemptId": 5,
+      "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+      "dishId": "RETRY-20261211_R1",
+      "source": "MQ",
+      "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+      "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+      "topic": "DishSyncLab20261211_R1",
+      "queueId": 0,
+      "queueOffset": 1,
+      "reconsumeTimes": 2,
+      "dbVersion": 1,
+      "esHttpStatus": 201,
+      "outcome": "APPLIED",
+      "error": null,
+      "atMillis": 1796966228585
+    },
+    "writeRequestCount": 0
+  },
+  "httpRecords": [
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/health",
+      "request": null,
+      "status": 200,
+      "response": {
+        "mysqlSelect1": 1,
+        "status": "UP"
+      },
+      "atMillis": 1796966206136
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966206150
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966206665
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966207179
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966207700
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966208225
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966208744
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966209266
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966209785
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966210308
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966210828
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966211348
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966211880
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966212400
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966212923
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966213443
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966213962
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966214479
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966215000
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966215520
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966216042
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966216563
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966217083
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966217601
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966218119
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966218634
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966219153
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966219670
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966220189
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966220708
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966221221
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966221740
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966222258
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966222776
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966223294
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966223812
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966224331
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966224850
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966225368
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966225887
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966226405
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966226924
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966227443
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966227959
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          }
+        ],
+        "es": {
+          "httpStatus": 200,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "_version": 1,
+            "_seq_no": 2,
+            "_primary_term": 1,
+            "found": true,
+            "_source": {
+              "id": "RETRY-20261211_R1",
+              "name": "青椒鸡丁",
+              "category": "川菜",
+              "price": 26.0,
+              "sales": 30,
+              "status": "可售",
+              "version": 1
+            }
+          }
+        }
+      },
+      "atMillis": 1796966228504
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/RETRY-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26.0,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:16:27.689",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "queueId": 3,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 3,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 3,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966188257
+          },
+          {
+            "attemptId": 4,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 0,
+            "reconsumeTimes": 1,
+            "dbVersion": 1,
+            "esHttpStatus": 403,
+            "outcome": "FAILED",
+            "error": "IllegalStateException: ES HTTP 403: {\"error\":{\"root_cause\":[{\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"}],\"type\":\"cluster_block_exception\",\"reason\":\"index [dish_sync] blocked by: [FORBIDDEN/8/index write (api)];\"},\"status\":403}",
+            "atMillis": 1796966198355
+          },
+          {
+            "attemptId": 5,
+            "eventId": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "dishId": "RETRY-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D9023658C8BE0002",
+            "messageKey": "28f37c05-7a92-46cb-ae9c-1fecf2efd4fb",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 0,
+            "queueOffset": 1,
+            "reconsumeTimes": 2,
+            "dbVersion": 1,
+            "esHttpStatus": 201,
+            "outcome": "APPLIED",
+            "error": null,
+            "atMillis": 1796966228585
+          }
+        ],
+        "es": {
+          "httpStatus": 200,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "RETRY-20261211_R1",
+            "_version": 1,
+            "_seq_no": 2,
+            "_primary_term": 1,
+            "found": true,
+            "_source": {
+              "id": "RETRY-20261211_R1",
+              "name": "青椒鸡丁",
+              "category": "川菜",
+              "price": 26.0,
+              "sales": 30,
+              "status": "可售",
+              "version": 1
+            }
+          }
+        }
+      },
+      "atMillis": 1796966229024
+    }
+  ]
+}

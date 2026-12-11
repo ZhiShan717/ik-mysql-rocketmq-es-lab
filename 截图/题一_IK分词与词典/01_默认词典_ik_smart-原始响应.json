@@ -1,0 +1,21 @@
+{
+  "url": "http://127.0.0.1:15601/api/console/proxy?path=_analyze%3Ffilter_path%3Dtokens.token&method=POST",
+  "httpStatus": 200,
+  "request": "{  \"text\": [    \"宫保鸡丁\",    \"螺蛳粉\"  ],  \"analyzer\": \"ik_smart\"}\n",
+  "response": {
+    "tokens": [
+      {
+        "token": "宫保"
+      },
+      {
+        "token": "鸡丁"
+      },
+      {
+        "token": "螺蛳"
+      },
+      {
+        "token": "粉"
+      }
+    ]
+  }
+}

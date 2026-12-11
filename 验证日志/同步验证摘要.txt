@@ -1,0 +1,15 @@
+create: PASSED
+update: PASSED
+fail: PASSED
+retry: PASSED
+
+以下逐行摘要从真实保存的HTTP/数据库记录导出：
+dishId=RETRY-20261211_R1
+eventId=28f37c05-7a92-46cb-ae9c-1fecf2efd4fb
+outbox.status=SENT sendAttempts=1
+msgId | reconsumeTimes | ES HTTP | outcome | atMillis
+AC1400011D0B5CB0D9023658C8BE0002 | 0 | 403 | FAILED | 1796966188257
+AC1400011D0B5CB0D9023658C8BE0002 | 1 | 403 | FAILED | 1796966198355
+AC1400011D0B5CB0D9023658C8BE0002 | 2 | 201 | APPLIED | 1796966228585
+首次失败到成功: 40.328秒
+retry阶段HTTP请求全部为GET；没有再次提交菜品或重新发布消息。

@@ -1,0 +1,6 @@
+GET dish_sync/_search?filter_path=hits.hits._source
+{
+  "size": 10,
+  "sort": [{"id": "asc"}],
+  "query": {"match_all": {}}
+}

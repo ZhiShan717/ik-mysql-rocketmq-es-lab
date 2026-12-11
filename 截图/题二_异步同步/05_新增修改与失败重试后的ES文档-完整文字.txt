@@ -1,0 +1,37 @@
+GET dish_sync/_search?filter_path=hits.hits._source
+{
+  "size": 10,
+  "sort": [{"id": "asc"}],
+  "query": {"match_all": {}}
+}
+
+
+HTTP 200（Kibana Console代理）
+{
+  "hits": {
+    "hits": [
+      {
+        "_source": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        }
+      },
+      {
+        "_source": {
+          "id": "SYNC-20261211_R1",
+          "name": "香辣鸡丁",
+          "category": "川菜",
+          "price": 32,
+          "sales": 120,
+          "status": "可售",
+          "version": 2
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "sourceURL": "https://release.infinilabs.com/analysis-ik/stable/elasticsearch-analysis-ik-8.17.0.zip",
+  "archiveBytes": 4618934,
+  "archiveSHA256": "8426e752b16efacc13a7098ca84b08a61a163d1778570697636f45efeffe4c1a",
+  "zipCRCVerified": true,
+  "descriptor": {
+    "description": "IK Analyzer for Elasticsearch",
+    "version": "8.17.0",
+    "name": "analysis-ik",
+    "classname": "com.infinilabs.ik.elasticsearch.AnalysisIkPlugin",
+    "java.version": "1.8",
+    "elasticsearch.version": "8.17.0"
+  },
+  "pluginDirectory": "C:\\Users\\34639\\Desktop\\codework\\_ik_sync_work\\ik-8.17.0-official",
+  "dictionaries": [
+    {
+      "file": "config\\main.dic",
+      "bytes": 3058510,
+      "sha256": "4b563250dd67a6200d31c7f84091f959188d2a505d0f681f8a927a3f115f618f",
+      "exactTargetMatches": [],
+      "substringTargetMatches": [],
+      "relatedExactEntries": [
+        {
+          "line": 223861,
+          "text": "螺蛳"
+        }
+      ]
+    },
+    {
+      "file": "config\\quantifier.dic",
+      "bytes": 1824,
+      "sha256": "eb5ec08ba11e389fcd856dddff0c079a7a8ebe5847aad0629f92c936ffee2171",
+      "exactTargetMatches": [],
+      "substringTargetMatches": [],
+      "relatedExactEntries": []
+    }
+  ]
+}

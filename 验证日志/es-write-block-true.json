@@ -1,0 +1,11 @@
+{
+  "method": "PUT",
+  "url": "http://127.0.0.1:19200/dish_sync/_settings",
+  "request": {
+    "index.blocks.write": true
+  },
+  "httpStatus": 200,
+  "response": {
+    "acknowledged": true
+  }
+}

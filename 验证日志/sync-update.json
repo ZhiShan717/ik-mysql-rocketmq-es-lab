@@ -1,0 +1,480 @@
+{
+  "phase": "update",
+  "runId": "20261211_R1",
+  "baseUrl": "http://127.0.0.1:18086",
+  "status": "passed",
+  "checks": {
+    "dishId": "SYNC-20261211_R1",
+    "eventId": "db4a2b17-5968-4867-982d-3c2dd285d448",
+    "version": 2,
+    "state": {
+      "dish": {
+        "id": "SYNC-20261211_R1",
+        "name": "香辣鸡丁",
+        "category": "川菜",
+        "price": 32.0,
+        "sales": 120,
+        "status": "可售",
+        "version": 2
+      },
+      "outbox": [
+        {
+          "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+          "dishId": "SYNC-20261211_R1",
+          "dishVersion": 1,
+          "status": "SENT",
+          "attempts": 1,
+          "nextRetryAt": "2026-12-11T05:15:57.318",
+          "lastError": null,
+          "msgId": "AC1400011D0B5CB0D902365852BF0000",
+          "queueId": 1,
+          "queueOffset": 0
+        },
+        {
+          "eventId": "db4a2b17-5968-4867-982d-3c2dd285d448",
+          "dishId": "SYNC-20261211_R1",
+          "dishVersion": 2,
+          "status": "SENT",
+          "attempts": 1,
+          "nextRetryAt": "2026-12-11T05:15:59.527",
+          "lastError": null,
+          "msgId": "AC1400011D0B5CB0D90236585AF80001",
+          "queueId": 2,
+          "queueOffset": 0
+        }
+      ],
+      "attempts": [
+        {
+          "attemptId": 1,
+          "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+          "dishId": "SYNC-20261211_R1",
+          "source": "MQ",
+          "msgId": "AC1400011D0B5CB0D902365852BF0000",
+          "messageKey": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+          "topic": "DishSyncLab20261211_R1",
+          "queueId": 1,
+          "queueOffset": 0,
+          "reconsumeTimes": 0,
+          "dbVersion": 1,
+          "esHttpStatus": 201,
+          "outcome": "APPLIED",
+          "error": null,
+          "atMillis": 1796966158516
+        },
+        {
+          "attemptId": 2,
+          "eventId": "db4a2b17-5968-4867-982d-3c2dd285d448",
+          "dishId": "SYNC-20261211_R1",
+          "source": "MQ",
+          "msgId": "AC1400011D0B5CB0D90236585AF80001",
+          "messageKey": "db4a2b17-5968-4867-982d-3c2dd285d448",
+          "topic": "DishSyncLab20261211_R1",
+          "queueId": 2,
+          "queueOffset": 0,
+          "reconsumeTimes": 0,
+          "dbVersion": 2,
+          "esHttpStatus": 200,
+          "outcome": "APPLIED",
+          "error": null,
+          "atMillis": 1796966160555
+        }
+      ],
+      "es": {
+        "httpStatus": 200,
+        "body": {
+          "_index": "dish_sync",
+          "_id": "SYNC-20261211_R1",
+          "_version": 2,
+          "_seq_no": 1,
+          "_primary_term": 1,
+          "found": true,
+          "_source": {
+            "id": "SYNC-20261211_R1",
+            "name": "香辣鸡丁",
+            "category": "川菜",
+            "price": 32.0,
+            "sales": 120,
+            "status": "可售",
+            "version": 2
+          }
+        }
+      }
+    },
+    "writeRequestCount": 1
+  },
+  "httpRecords": [
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/health",
+      "request": null,
+      "status": 200,
+      "response": {
+        "mysqlSelect1": 1,
+        "status": "UP"
+      },
+      "atMillis": 1796966159495
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/SYNC-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "SYNC-20261211_R1",
+          "name": "宫保鸡丁",
+          "category": "川菜",
+          "price": 28.5,
+          "sales": 100,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "dishId": "SYNC-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:15:57.318",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D902365852BF0000",
+            "queueId": 1,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 1,
+            "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "dishId": "SYNC-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D902365852BF0000",
+            "messageKey": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 1,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 201,
+            "outcome": "APPLIED",
+            "error": null,
+            "atMillis": 1796966158516
+          }
+        ],
+        "es": {
+          "httpStatus": 200,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "SYNC-20261211_R1",
+            "_version": 1,
+            "_seq_no": 0,
+            "_primary_term": 1,
+            "found": true,
+            "_source": {
+              "id": "SYNC-20261211_R1",
+              "name": "宫保鸡丁",
+              "category": "川菜",
+              "price": 28.5,
+              "sales": 100,
+              "status": "可售",
+              "version": 1
+            }
+          }
+        }
+      },
+      "atMillis": 1796966159514
+    },
+    {
+      "method": "PUT",
+      "url": "http://127.0.0.1:18086/api/dishes/SYNC-20261211_R1",
+      "request": {
+        "name": "香辣鸡丁",
+        "category": "川菜",
+        "price": 32,
+        "sales": 120,
+        "status": "可售"
+      },
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "SYNC-20261211_R1",
+          "name": "香辣鸡丁",
+          "category": "川菜",
+          "price": 32,
+          "sales": 120,
+          "status": "可售",
+          "version": 2
+        },
+        "eventId": "db4a2b17-5968-4867-982d-3c2dd285d448"
+      },
+      "atMillis": 1796966159531
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/SYNC-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "SYNC-20261211_R1",
+          "name": "香辣鸡丁",
+          "category": "川菜",
+          "price": 32.0,
+          "sales": 120,
+          "status": "可售",
+          "version": 2
+        },
+        "outbox": [
+          {
+            "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "dishId": "SYNC-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:15:57.318",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D902365852BF0000",
+            "queueId": 1,
+            "queueOffset": 0
+          },
+          {
+            "eventId": "db4a2b17-5968-4867-982d-3c2dd285d448",
+            "dishId": "SYNC-20261211_R1",
+            "dishVersion": 2,
+            "status": "PENDING",
+            "attempts": 0,
+            "nextRetryAt": "2026-12-11T05:15:59.527",
+            "lastError": null,
+            "msgId": null,
+            "queueId": null,
+            "queueOffset": null
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 1,
+            "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "dishId": "SYNC-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D902365852BF0000",
+            "messageKey": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 1,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 201,
+            "outcome": "APPLIED",
+            "error": null,
+            "atMillis": 1796966158516
+          }
+        ],
+        "es": {
+          "httpStatus": 200,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "SYNC-20261211_R1",
+            "_version": 1,
+            "_seq_no": 0,
+            "_primary_term": 1,
+            "found": true,
+            "_source": {
+              "id": "SYNC-20261211_R1",
+              "name": "宫保鸡丁",
+              "category": "川菜",
+              "price": 28.5,
+              "sales": 100,
+              "status": "可售",
+              "version": 1
+            }
+          }
+        }
+      },
+      "atMillis": 1796966159550
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/SYNC-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "SYNC-20261211_R1",
+          "name": "香辣鸡丁",
+          "category": "川菜",
+          "price": 32.0,
+          "sales": 120,
+          "status": "可售",
+          "version": 2
+        },
+        "outbox": [
+          {
+            "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "dishId": "SYNC-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:15:57.318",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D902365852BF0000",
+            "queueId": 1,
+            "queueOffset": 0
+          },
+          {
+            "eventId": "db4a2b17-5968-4867-982d-3c2dd285d448",
+            "dishId": "SYNC-20261211_R1",
+            "dishVersion": 2,
+            "status": "PENDING",
+            "attempts": 0,
+            "nextRetryAt": "2026-12-11T05:15:59.527",
+            "lastError": null,
+            "msgId": null,
+            "queueId": null,
+            "queueOffset": null
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 1,
+            "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "dishId": "SYNC-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D902365852BF0000",
+            "messageKey": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 1,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 201,
+            "outcome": "APPLIED",
+            "error": null,
+            "atMillis": 1796966158516
+          }
+        ],
+        "es": {
+          "httpStatus": 200,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "SYNC-20261211_R1",
+            "_version": 1,
+            "_seq_no": 0,
+            "_primary_term": 1,
+            "found": true,
+            "_source": {
+              "id": "SYNC-20261211_R1",
+              "name": "宫保鸡丁",
+              "category": "川菜",
+              "price": 28.5,
+              "sales": 100,
+              "status": "可售",
+              "version": 1
+            }
+          }
+        }
+      },
+      "atMillis": 1796966160072
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/SYNC-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "SYNC-20261211_R1",
+          "name": "香辣鸡丁",
+          "category": "川菜",
+          "price": 32.0,
+          "sales": 120,
+          "status": "可售",
+          "version": 2
+        },
+        "outbox": [
+          {
+            "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "dishId": "SYNC-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:15:57.318",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D902365852BF0000",
+            "queueId": 1,
+            "queueOffset": 0
+          },
+          {
+            "eventId": "db4a2b17-5968-4867-982d-3c2dd285d448",
+            "dishId": "SYNC-20261211_R1",
+            "dishVersion": 2,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:15:59.527",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D90236585AF80001",
+            "queueId": 2,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 1,
+            "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "dishId": "SYNC-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D902365852BF0000",
+            "messageKey": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 1,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 201,
+            "outcome": "APPLIED",
+            "error": null,
+            "atMillis": 1796966158516
+          },
+          {
+            "attemptId": 2,
+            "eventId": "db4a2b17-5968-4867-982d-3c2dd285d448",
+            "dishId": "SYNC-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D90236585AF80001",
+            "messageKey": "db4a2b17-5968-4867-982d-3c2dd285d448",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 2,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 2,
+            "esHttpStatus": 200,
+            "outcome": "APPLIED",
+            "error": null,
+            "atMillis": 1796966160555
+          }
+        ],
+        "es": {
+          "httpStatus": 200,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "SYNC-20261211_R1",
+            "_version": 2,
+            "_seq_no": 1,
+            "_primary_term": 1,
+            "found": true,
+            "_source": {
+              "id": "SYNC-20261211_R1",
+              "name": "香辣鸡丁",
+              "category": "川菜",
+              "price": 32.0,
+              "sales": 120,
+              "status": "可售",
+              "version": 2
+            }
+          }
+        }
+      },
+      "atMillis": 1796966160605
+    }
+  ]
+}

@@ -1,0 +1,340 @@
+{
+  "phase": "create",
+  "runId": "20261211_R1",
+  "baseUrl": "http://127.0.0.1:18086",
+  "status": "passed",
+  "checks": {
+    "dishId": "SYNC-20261211_R1",
+    "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+    "version": 1,
+    "state": {
+      "dish": {
+        "id": "SYNC-20261211_R1",
+        "name": "宫保鸡丁",
+        "category": "川菜",
+        "price": 28.5,
+        "sales": 100,
+        "status": "可售",
+        "version": 1
+      },
+      "outbox": [
+        {
+          "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+          "dishId": "SYNC-20261211_R1",
+          "dishVersion": 1,
+          "status": "SENT",
+          "attempts": 1,
+          "nextRetryAt": "2026-12-11T05:15:57.318",
+          "lastError": null,
+          "msgId": "AC1400011D0B5CB0D902365852BF0000",
+          "queueId": 1,
+          "queueOffset": 0
+        }
+      ],
+      "attempts": [
+        {
+          "attemptId": 1,
+          "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+          "dishId": "SYNC-20261211_R1",
+          "source": "MQ",
+          "msgId": "AC1400011D0B5CB0D902365852BF0000",
+          "messageKey": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+          "topic": "DishSyncLab20261211_R1",
+          "queueId": 1,
+          "queueOffset": 0,
+          "reconsumeTimes": 0,
+          "dbVersion": 1,
+          "esHttpStatus": 201,
+          "outcome": "APPLIED",
+          "error": null,
+          "atMillis": 1796966158516
+        }
+      ],
+      "es": {
+        "httpStatus": 200,
+        "body": {
+          "_index": "dish_sync",
+          "_id": "SYNC-20261211_R1",
+          "_version": 1,
+          "_seq_no": 0,
+          "_primary_term": 1,
+          "found": true,
+          "_source": {
+            "id": "SYNC-20261211_R1",
+            "name": "宫保鸡丁",
+            "category": "川菜",
+            "price": 28.5,
+            "sales": 100,
+            "status": "可售",
+            "version": 1
+          }
+        }
+      }
+    },
+    "writeRequestCount": 1
+  },
+  "httpRecords": [
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/health",
+      "request": null,
+      "status": 200,
+      "response": {
+        "mysqlSelect1": 1,
+        "status": "UP"
+      },
+      "atMillis": 1796966156073
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/SYNC-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": null,
+        "outbox": [],
+        "attempts": [],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "SYNC-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966156558
+    },
+    {
+      "method": "POST",
+      "url": "http://127.0.0.1:18086/api/dishes/SYNC-20261211_R1",
+      "request": {
+        "name": "宫保鸡丁",
+        "category": "川菜",
+        "price": 28.5,
+        "sales": 100,
+        "status": "可售"
+      },
+      "status": 201,
+      "response": {
+        "dish": {
+          "id": "SYNC-20261211_R1",
+          "name": "宫保鸡丁",
+          "category": "川菜",
+          "price": 28.5,
+          "sales": 100,
+          "status": "可售",
+          "version": 1
+        },
+        "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3"
+      },
+      "atMillis": 1796966157362
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/SYNC-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "SYNC-20261211_R1",
+          "name": "宫保鸡丁",
+          "category": "川菜",
+          "price": 28.5,
+          "sales": 100,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "dishId": "SYNC-20261211_R1",
+            "dishVersion": 1,
+            "status": "PENDING",
+            "attempts": 0,
+            "nextRetryAt": "2026-12-11T05:15:57.318",
+            "lastError": null,
+            "msgId": null,
+            "queueId": null,
+            "queueOffset": null
+          }
+        ],
+        "attempts": [],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "SYNC-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966157434
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/SYNC-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "SYNC-20261211_R1",
+          "name": "宫保鸡丁",
+          "category": "川菜",
+          "price": 28.5,
+          "sales": 100,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "dishId": "SYNC-20261211_R1",
+            "dishVersion": 1,
+            "status": "PENDING",
+            "attempts": 0,
+            "nextRetryAt": "2026-12-11T05:15:57.318",
+            "lastError": null,
+            "msgId": null,
+            "queueId": null,
+            "queueOffset": null
+          }
+        ],
+        "attempts": [],
+        "es": {
+          "httpStatus": 404,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "SYNC-20261211_R1",
+            "found": false
+          }
+        }
+      },
+      "atMillis": 1796966157962
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/SYNC-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "SYNC-20261211_R1",
+          "name": "宫保鸡丁",
+          "category": "川菜",
+          "price": 28.5,
+          "sales": 100,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "dishId": "SYNC-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:15:57.318",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D902365852BF0000",
+            "queueId": 1,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [],
+        "es": {
+          "httpStatus": 200,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "SYNC-20261211_R1",
+            "_version": 1,
+            "_seq_no": 0,
+            "_primary_term": 1,
+            "found": true,
+            "_source": {
+              "id": "SYNC-20261211_R1",
+              "name": "宫保鸡丁",
+              "category": "川菜",
+              "price": 28.5,
+              "sales": 100,
+              "status": "可售",
+              "version": 1
+            }
+          }
+        }
+      },
+      "atMillis": 1796966158486
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:18086/api/dishes/SYNC-20261211_R1/state",
+      "request": null,
+      "status": 200,
+      "response": {
+        "dish": {
+          "id": "SYNC-20261211_R1",
+          "name": "宫保鸡丁",
+          "category": "川菜",
+          "price": 28.5,
+          "sales": 100,
+          "status": "可售",
+          "version": 1
+        },
+        "outbox": [
+          {
+            "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "dishId": "SYNC-20261211_R1",
+            "dishVersion": 1,
+            "status": "SENT",
+            "attempts": 1,
+            "nextRetryAt": "2026-12-11T05:15:57.318",
+            "lastError": null,
+            "msgId": "AC1400011D0B5CB0D902365852BF0000",
+            "queueId": 1,
+            "queueOffset": 0
+          }
+        ],
+        "attempts": [
+          {
+            "attemptId": 1,
+            "eventId": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "dishId": "SYNC-20261211_R1",
+            "source": "MQ",
+            "msgId": "AC1400011D0B5CB0D902365852BF0000",
+            "messageKey": "04036ae6-7ccb-4eda-8dc8-4fed9ff13ff3",
+            "topic": "DishSyncLab20261211_R1",
+            "queueId": 1,
+            "queueOffset": 0,
+            "reconsumeTimes": 0,
+            "dbVersion": 1,
+            "esHttpStatus": 201,
+            "outcome": "APPLIED",
+            "error": null,
+            "atMillis": 1796966158516
+          }
+        ],
+        "es": {
+          "httpStatus": 200,
+          "body": {
+            "_index": "dish_sync",
+            "_id": "SYNC-20261211_R1",
+            "_version": 1,
+            "_seq_no": 0,
+            "_primary_term": 1,
+            "found": true,
+            "_source": {
+              "id": "SYNC-20261211_R1",
+              "name": "宫保鸡丁",
+              "category": "川菜",
+              "price": 28.5,
+              "sales": 100,
+              "status": "可售",
+              "version": 1
+            }
+          }
+        }
+      },
+      "atMillis": 1796966159012
+    }
+  ]
+}

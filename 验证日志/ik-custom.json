@@ -1,0 +1,105 @@
+{
+  "phase": "custom",
+  "records": [
+    {
+      "request": {
+        "analyzer": "ik_smart",
+        "text": "宫保鸡丁"
+      },
+      "httpStatus": 200,
+      "response": {
+        "tokens": [
+          {
+            "token": "宫保",
+            "start_offset": 0,
+            "end_offset": 2,
+            "type": "CN_WORD",
+            "position": 0
+          },
+          {
+            "token": "鸡丁",
+            "start_offset": 2,
+            "end_offset": 4,
+            "type": "CN_WORD",
+            "position": 1
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "analyzer": "ik_smart",
+        "text": "螺蛳粉"
+      },
+      "httpStatus": 200,
+      "response": {
+        "tokens": [
+          {
+            "token": "螺蛳粉",
+            "start_offset": 0,
+            "end_offset": 3,
+            "type": "CN_WORD",
+            "position": 0
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "analyzer": "ik_max_word",
+        "text": "宫保鸡丁"
+      },
+      "httpStatus": 200,
+      "response": {
+        "tokens": [
+          {
+            "token": "宫保",
+            "start_offset": 0,
+            "end_offset": 2,
+            "type": "CN_WORD",
+            "position": 0
+          },
+          {
+            "token": "鸡丁",
+            "start_offset": 2,
+            "end_offset": 4,
+            "type": "CN_WORD",
+            "position": 1
+          }
+        ]
+      }
+    },
+    {
+      "request": {
+        "analyzer": "ik_max_word",
+        "text": "螺蛳粉"
+      },
+      "httpStatus": 200,
+      "response": {
+        "tokens": [
+          {
+            "token": "螺蛳粉",
+            "start_offset": 0,
+            "end_offset": 3,
+            "type": "CN_WORD",
+            "position": 0
+          },
+          {
+            "token": "螺蛳",
+            "start_offset": 0,
+            "end_offset": 2,
+            "type": "CN_WORD",
+            "position": 1
+          },
+          {
+            "token": "粉",
+            "start_offset": 2,
+            "end_offset": 3,
+            "type": "CN_CHAR",
+            "position": 2
+          }
+        ]
+      }
+    }
+  ]
+}

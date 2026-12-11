@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE properties SYSTEM "http://java.sun.com/dtd/properties.dtd">
+<properties>
+  <comment>IK自定义词典：校园外卖菜品名称</comment>
+  <entry key="ext_dict">custom.dic</entry>
+  <entry key="ext_stopwords"></entry>
+</properties>

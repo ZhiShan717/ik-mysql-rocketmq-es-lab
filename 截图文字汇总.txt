@@ -1,0 +1,358 @@
+截图文字汇总（UTF-8，可编辑）
+内容来自本次原生Kibana页面；每图的请求、完整响应、可见文字和原始JSON均在对应目录。
+
+一、题目截图文字
+题目原文
+
+1.给 ES 装上 IK 分词器，用 _analyze 分别用 ik_smart 和 ik_max_word 测试“宫保鸡丁”“螺蛳粉”的分词结果并截图对比，再配置自定义词典把“螺蛳粉”加进去，重新测试验证不再被切碎。把过程和截图整理成文档提交 Git。
+
+2.用 RocketMQ 实现“菜品 MySQL 异步同步到 ES”：新增/修改菜品写完 MySQL 后发消息，写一个消费者把数据同步到 ES（含失败重试思路）。提交 Git。
+
+页面文字
+
+开始作业
+
+提交栏文字
+
+ik_smart / ik_max_word 分词对比及自定义词典生效截图（支持上传多张） *
+点击选择多张，或拖拽/粘贴多张截图
+
+
+1、截图/题一_IK分词与词典/01_默认词典_ik_smart.png
+
+完整请求和响应：
+POST _analyze?filter_path=tokens.token
+{
+  "text": [
+    "宫保鸡丁",
+    "螺蛳粉"
+  ],
+  "analyzer": "ik_smart"
+}
+
+
+HTTP 200（Kibana Console代理）
+{
+  "tokens": [
+    {
+      "token": "宫保"
+    },
+    {
+      "token": "鸡丁"
+    },
+    {
+      "token": "螺蛳"
+    },
+    {
+      "token": "粉"
+    }
+  ]
+}
+
+截图编辑区可见文字：
+页面：http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求编辑区（截图可见）：
+POST _analyze?filter_path=tokens.token
+{
+  "text": [
+    "宫保鸡丁",
+    "螺蛳粉"
+  ],
+  "analyzer": "ik_smart"
+}
+
+
+响应编辑区（截图可见）：
+{
+  "tokens": [
+    {
+      "token": "宫保"
+    },
+    {
+      "token": "鸡丁"
+    },
+    {
+      "token": "螺蛳"
+    },
+    {
+      "token": "粉"
+    }
+  ]
+}
+
+
+2、截图/题一_IK分词与词典/02_默认词典_ik_max_word.png
+
+完整请求和响应：
+POST _analyze?filter_path=tokens.token
+{
+  "text": [
+    "宫保鸡丁",
+    "螺蛳粉"
+  ],
+  "analyzer": "ik_max_word"
+}
+
+
+HTTP 200（Kibana Console代理）
+{
+  "tokens": [
+    {
+      "token": "宫保"
+    },
+    {
+      "token": "鸡丁"
+    },
+    {
+      "token": "螺蛳"
+    },
+    {
+      "token": "粉"
+    }
+  ]
+}
+
+截图编辑区可见文字：
+页面：http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求编辑区（截图可见）：
+POST _analyze?filter_path=tokens.token
+{
+  "text": [
+    "宫保鸡丁",
+    "螺蛳粉"
+  ],
+  "analyzer": "ik_max_word"
+}
+
+
+响应编辑区（截图可见）：
+{
+  "tokens": [
+    {
+      "token": "宫保"
+    },
+    {
+      "token": "鸡丁"
+    },
+    {
+      "token": "螺蛳"
+    },
+    {
+      "token": "粉"
+    }
+  ]
+}
+
+
+3、截图/题一_IK分词与词典/03_自定义词典_ik_smart.png
+
+完整请求和响应：
+POST _analyze?filter_path=tokens.token
+{
+  "text": [
+    "宫保鸡丁",
+    "螺蛳粉"
+  ],
+  "analyzer": "ik_smart"
+}
+
+
+HTTP 200（Kibana Console代理）
+{
+  "tokens": [
+    {
+      "token": "宫保"
+    },
+    {
+      "token": "鸡丁"
+    },
+    {
+      "token": "螺蛳粉"
+    }
+  ]
+}
+
+截图编辑区可见文字：
+页面：http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求编辑区（截图可见）：
+POST _analyze?filter_path=tokens.token
+{
+  "text": [
+    "宫保鸡丁",
+    "螺蛳粉"
+  ],
+  "analyzer": "ik_smart"
+}
+
+
+响应编辑区（截图可见）：
+{
+  "tokens": [
+    {
+      "token": "宫保"
+    },
+    {
+      "token": "鸡丁"
+    },
+    {
+      "token": "螺蛳粉"
+    }
+  ]
+}
+
+
+4、截图/题一_IK分词与词典/04_自定义词典_ik_max_word.png
+
+完整请求和响应：
+POST _analyze?filter_path=tokens.token
+{
+  "text": [
+    "宫保鸡丁",
+    "螺蛳粉"
+  ],
+  "analyzer": "ik_max_word"
+}
+
+
+HTTP 200（Kibana Console代理）
+{
+  "tokens": [
+    {
+      "token": "宫保"
+    },
+    {
+      "token": "鸡丁"
+    },
+    {
+      "token": "螺蛳粉"
+    },
+    {
+      "token": "螺蛳"
+    },
+    {
+      "token": "粉"
+    }
+  ]
+}
+
+截图编辑区可见文字：
+页面：http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求编辑区（截图可见）：
+POST _analyze?filter_path=tokens.token
+{
+  "text": [
+    "宫保鸡丁",
+    "螺蛳粉"
+  ],
+  "analyzer": "ik_max_word"
+}
+
+
+响应编辑区（截图可见）：
+{
+  "tokens": [
+    {
+      "token": "宫保"
+    },
+    {
+      "token": "鸡丁"
+    },
+    {
+      "token": "螺蛳粉"
+    },
+    {
+      "token": "螺蛳"
+    },
+    {
+      "token": "粉"
+    }
+  ]
+}
+
+
+5、截图/题二_异步同步/05_新增修改与失败重试后的ES文档.png
+
+完整请求和响应：
+GET dish_sync/_search?filter_path=hits.hits._source
+{
+  "size": 10,
+  "sort": [{"id": "asc"}],
+  "query": {"match_all": {}}
+}
+
+
+HTTP 200（Kibana Console代理）
+{
+  "hits": {
+    "hits": [
+      {
+        "_source": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        }
+      },
+      {
+        "_source": {
+          "id": "SYNC-20261211_R1",
+          "name": "香辣鸡丁",
+          "category": "川菜",
+          "price": 32,
+          "sales": 120,
+          "status": "可售",
+          "version": 2
+        }
+      }
+    ]
+  }
+}
+
+截图编辑区可见文字：
+页面：http://127.0.0.1:15601/app/dev_tools#/console/shell
+
+请求编辑区（截图可见）：
+GET dish_sync/_search?filter_path=hits.hits._source
+{
+  "size": 10,
+  "sort": [{"id": "asc"}],
+  "query": {"match_all": {}}
+}
+
+
+响应编辑区（截图可见）：
+{
+  "hits": {
+    "hits": [
+      {
+        "_source": {
+          "id": "RETRY-20261211_R1",
+          "name": "青椒鸡丁",
+          "category": "川菜",
+          "price": 26,
+          "sales": 30,
+          "status": "可售",
+          "version": 1
+        }
+      },
+      {
+        "_source": {
+          "id": "SYNC-20261211_R1",
+          "name": "香辣鸡丁",
+          "category": "川菜",
+          "price": 32,
+          "sales": 120,
+          "status": "可售",
+          "version": 2
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,357 @@
+{
+  "capturedAtUTC": "2026-12-11T05:19:51.616584+00:00",
+  "collection": "Read-only Docker inspect/exec, HTTP GET and version queries; no service mutation. Container Env and keeper identity tokens are not captured.",
+  "result": "PASS",
+  "containers": [
+    {
+      "name": "ik-sync-lab-20261211-es",
+      "id": "c474d43d425eace53da6be42335ceb7b5cbf47329acf4187daa2d10ebee1399b",
+      "labels": {
+        "codex.task": "ik-sync-20261211",
+        "com.docker.compose.config-hash": "2aa07a89ba70b390edc03851321f2be37c15ca44e08b5354911534b2bd737c37",
+        "com.docker.compose.container-number": "1",
+        "com.docker.compose.depends_on": "",
+        "com.docker.compose.image": "sha256:eba5c5286e57d11e929bf4a5fad8e142d598cce79502298ce76ff515f1809d4b",
+        "com.docker.compose.oneoff": "False",
+        "com.docker.compose.project": "ik-sync-lab-20261211",
+        "com.docker.compose.project.config_files": "/mnt/c/Users/34639/Desktop/codework/IK分词与菜品异步同步作业/docker-compose.yml",
+        "com.docker.compose.project.working_dir": "/mnt/c/Users/34639/Desktop/codework/IK分词与菜品异步同步作业",
+        "com.docker.compose.service": "elasticsearch",
+        "com.docker.compose.version": "2.40.3",
+        "org.label-schema.build-date": "2024-12-11T12:08:05.663969764Z",
+        "org.label-schema.license": "Elastic-License-2.0",
+        "org.label-schema.name": "Elasticsearch",
+        "org.label-schema.schema-version": "1.0",
+        "org.label-schema.url": "https://www.elastic.co/products/elasticsearch",
+        "org.label-schema.usage": "https://www.elastic.co/guide/en/elasticsearch/reference/index.html",
+        "org.label-schema.vcs-ref": "2b6a7fed44faa321997703718f07ee0420804b41",
+        "org.label-schema.vcs-url": "https://github.com/elastic/elasticsearch",
+        "org.label-schema.vendor": "Elastic",
+        "org.label-schema.version": "8.17.0",
+        "org.opencontainers.image.created": "2024-12-11T12:08:05.663969764Z",
+        "org.opencontainers.image.documentation": "https://www.elastic.co/guide/en/elasticsearch/reference/index.html",
+        "org.opencontainers.image.licenses": "Elastic-License-2.0",
+        "org.opencontainers.image.ref.name": "ubuntu",
+        "org.opencontainers.image.revision": "2b6a7fed44faa321997703718f07ee0420804b41",
+        "org.opencontainers.image.source": "https://github.com/elastic/elasticsearch",
+        "org.opencontainers.image.title": "Elasticsearch",
+        "org.opencontainers.image.url": "https://www.elastic.co/products/elasticsearch",
+        "org.opencontainers.image.vendor": "Elastic",
+        "org.opencontainers.image.version": "8.17.0"
+      },
+      "state": "running",
+      "health": {
+        "status": "healthy",
+        "failingStreak": 0
+      },
+      "restartCount": 0,
+      "imageReference": "docker.elastic.co/elasticsearch/elasticsearch:8.17.0",
+      "imageID": "sha256:eba5c5286e57d11e929bf4a5fad8e142d598cce79502298ce76ff515f1809d4b",
+      "mounts": [],
+      "tmpfs": {},
+      "ports": {
+        "9200/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "19200"
+          }
+        ],
+        "9300/tcp": null
+      },
+      "networks": {
+        "ik-sync-lab-20261211": {
+          "ipAddress": "172.20.0.3",
+          "gateway": "172.20.0.1"
+        },
+        "rocketmq-lab-20261128_rocketmq": {
+          "ipAddress": "172.30.82.21",
+          "gateway": "172.30.82.1"
+        }
+      }
+    },
+    {
+      "name": "ik-sync-lab-20261211-kibana",
+      "id": "79a6c6b2907c1449e1ef4ba18242ab8d03a60c26bdbe3886ebe308e2d63e2eb6",
+      "labels": {
+        "codex.task": "ik-sync-20261211",
+        "com.docker.compose.config-hash": "dfa073cb85e2b628808dcd1045021217a240019fc89b93a75f2498baa0b3b08c",
+        "com.docker.compose.container-number": "1",
+        "com.docker.compose.depends_on": "elasticsearch:service_healthy:false",
+        "com.docker.compose.image": "sha256:efffd18840ce5f2caa0d59041612cb6f09e8c476a5eb8f871681d8f54e905201",
+        "com.docker.compose.oneoff": "False",
+        "com.docker.compose.project": "ik-sync-lab-20261211",
+        "com.docker.compose.project.config_files": "/mnt/c/Users/34639/Desktop/codework/IK分词与菜品异步同步作业/docker-compose.yml",
+        "com.docker.compose.project.working_dir": "/mnt/c/Users/34639/Desktop/codework/IK分词与菜品异步同步作业",
+        "com.docker.compose.service": "kibana",
+        "com.docker.compose.version": "2.40.3",
+        "org.label-schema.build-date": "2024-12-11T11:12:31.173Z",
+        "org.label-schema.license": "Elastic License",
+        "org.label-schema.name": "Kibana",
+        "org.label-schema.schema-version": "1.0",
+        "org.label-schema.url": "https://www.elastic.co/products/kibana",
+        "org.label-schema.usage": "https://www.elastic.co/guide/en/kibana/reference/index.html",
+        "org.label-schema.vcs-ref": "86cbc85e621f4f3f701ed230f4e859ac5a80145b",
+        "org.label-schema.vcs-url": "https://github.com/elastic/kibana",
+        "org.label-schema.vendor": "Elastic",
+        "org.label-schema.version": "8.17.0",
+        "org.opencontainers.image.created": "2024-12-11T11:12:31.173Z",
+        "org.opencontainers.image.documentation": "https://www.elastic.co/guide/en/kibana/reference/index.html",
+        "org.opencontainers.image.licenses": "Elastic License",
+        "org.opencontainers.image.ref.name": "ubuntu",
+        "org.opencontainers.image.revision": "86cbc85e621f4f3f701ed230f4e859ac5a80145b",
+        "org.opencontainers.image.source": "https://github.com/elastic/kibana",
+        "org.opencontainers.image.title": "Kibana",
+        "org.opencontainers.image.url": "https://www.elastic.co/products/kibana",
+        "org.opencontainers.image.vendor": "Elastic",
+        "org.opencontainers.image.version": "8.17.0"
+      },
+      "state": "running",
+      "health": {
+        "status": "healthy",
+        "failingStreak": 0
+      },
+      "restartCount": 0,
+      "imageReference": "docker.elastic.co/kibana/kibana:8.17.0",
+      "imageID": "sha256:efffd18840ce5f2caa0d59041612cb6f09e8c476a5eb8f871681d8f54e905201",
+      "mounts": [],
+      "tmpfs": {},
+      "ports": {
+        "5601/tcp": [
+          {
+            "HostIp": "0.0.0.0",
+            "HostPort": "15601"
+          },
+          {
+            "HostIp": "::",
+            "HostPort": "15601"
+          }
+        ]
+      },
+      "networks": {
+        "ik-sync-lab-20261211": {
+          "ipAddress": "172.20.0.4",
+          "gateway": "172.20.0.1"
+        }
+      }
+    },
+    {
+      "name": "ik-sync-lab-20261211-mysql",
+      "id": "b060181974bfec4210438e3eda65b132b50520bb9a2753500a90dfed1e4cb299",
+      "labels": {
+        "codex.task": "ik-sync-20261211",
+        "com.docker.compose.config-hash": "759bb07e4e6a42543b5bb3664f851ec4679bce534e3bef9109d96634433e6f3c",
+        "com.docker.compose.container-number": "1",
+        "com.docker.compose.depends_on": "",
+        "com.docker.compose.image": "sha256:a81d043930e51745522bd5c430961cf8286f0a23f0a9a2a6e0108f7ea71b0902",
+        "com.docker.compose.oneoff": "False",
+        "com.docker.compose.project": "ik-sync-lab-20261211",
+        "com.docker.compose.project.config_files": "/mnt/c/Users/34639/Desktop/codework/IK分词与菜品异步同步作业/docker-compose.yml",
+        "com.docker.compose.project.working_dir": "/mnt/c/Users/34639/Desktop/codework/IK分词与菜品异步同步作业",
+        "com.docker.compose.service": "mysql",
+        "com.docker.compose.version": "2.40.3"
+      },
+      "state": "running",
+      "health": {
+        "status": "healthy",
+        "failingStreak": 0
+      },
+      "restartCount": 0,
+      "imageReference": "mysql:8.4",
+      "imageID": "sha256:a81d043930e51745522bd5c430961cf8286f0a23f0a9a2a6e0108f7ea71b0902",
+      "mounts": [],
+      "tmpfs": {
+        "/var/lib/mysql": "uid=999,gid=999,mode=0750,size=512m"
+      },
+      "ports": {
+        "3306/tcp": [
+          {
+            "HostIp": "127.0.0.1",
+            "HostPort": "13306"
+          }
+        ],
+        "33060/tcp": null
+      },
+      "networks": {
+        "ik-sync-lab-20261211": {
+          "ipAddress": "172.20.0.2",
+          "gateway": "172.20.0.1"
+        },
+        "rocketmq-lab-20261128_rocketmq": {
+          "ipAddress": "172.30.82.22",
+          "gateway": "172.30.82.1"
+        }
+      }
+    }
+  ],
+  "versions": {
+    "elasticsearch": {
+      "number": "8.17.0",
+      "build_flavor": "default",
+      "build_type": "docker",
+      "build_hash": "2b6a7fed44faa321997703718f07ee0420804b41",
+      "build_date": "2024-12-11T12:08:05.663969764Z",
+      "build_snapshot": false,
+      "lucene_version": "9.12.0",
+      "minimum_wire_compatibility_version": "7.17.0",
+      "minimum_index_compatibility_version": "7.0.0"
+    },
+    "kibana": {
+      "number": "8.17.0",
+      "build_hash": "86cbc85e621f4f3f701ed230f4e859ac5a80145b",
+      "build_number": 80539,
+      "build_snapshot": false,
+      "build_flavor": "traditional",
+      "build_date": "2024-12-11T11:12:33.481Z"
+    },
+    "kibanaOverallStatus": {
+      "level": "available",
+      "summary": "All services and plugins are available"
+    },
+    "mysql": "/usr/sbin/mysqld  Ver 8.4.13 for Linux on x86_64 (MySQL Community Server - GPL)",
+    "javaBinary": "/usr/lib/jvm/java-21-openjdk-amd64/bin/java",
+    "javaVersion": "openjdk version \"21.0.13.1\" 2026-11-17\nOpenJDK Runtime Environment (build 21.0.13.1+2-1-26.04.1-Ubuntu)\nOpenJDK 64-Bit Server VM (build 21.0.13.1+2-1-26.04.1-Ubuntu, mixed mode, sharing)",
+    "mavenBinary": "/mnt/d/maven/apache-maven-3.9.9-bin/apache-maven-3.9.9/bin/mvn",
+    "mavenVersion": "Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)\nMaven home: /mnt/d/maven/apache-maven-3.9.9-bin/apache-maven-3.9.9\nJava version: 21.0.13.1, vendor: Ubuntu, runtime: /usr/lib/jvm/java-21-openjdk-amd64\nDefault locale: en, platform encoding: UTF-8\nOS name: \"linux\", version: \"6.18.33.2-microsoft-standard-wsl2\", arch: \"amd64\", family: \"unix\""
+  },
+  "ik": {
+    "nodesPlugins": [
+      {
+        "nodeId": "RCt5Y16BT8GmLuhDoUrY_A",
+        "name": "ik-sync-node",
+        "plugins": [
+          {
+            "name": "analysis-ik",
+            "version": "8.17.0",
+            "elasticsearch_version": "8.17.0",
+            "java_version": "1.8",
+            "description": "IK Analyzer for Elasticsearch",
+            "classname": "com.infinilabs.ik.elasticsearch.AnalysisIkPlugin"
+          }
+        ]
+      }
+    ],
+    "mainDictionary": {
+      "containerPath": "/usr/share/elasticsearch/config/analysis-ik/main.dic",
+      "sha256": "4b563250dd67a6200d31c7f84091f959188d2a505d0f681f8a927a3f115f618f",
+      "bytes": 3058510,
+      "matchesOriginalOfficialSHA256": true,
+      "containsTargetTerm": false
+    },
+    "customConfiguration": {
+      "custom.dic": {
+        "containerPath": "/usr/share/elasticsearch/config/analysis-ik/custom.dic",
+        "bytes": 10,
+        "sha256": "69a25cd13399a442b6ffaac5fde8eb9ea59a24397fd7d3d08054c019345f0fab",
+        "content": "螺蛳粉\n",
+        "equalsSubmittedConfiguration": true
+      },
+      "IKAnalyzer.cfg.xml": {
+        "containerPath": "/usr/share/elasticsearch/config/analysis-ik/IKAnalyzer.cfg.xml",
+        "bytes": 283,
+        "sha256": "d91ecf9568032c16cae8d3a6200f471bdda6906251a4b03ee409224b4402ead1",
+        "content": "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\n<!DOCTYPE properties SYSTEM \"http://java.sun.com/dtd/properties.dtd\">\n<properties>\n  <comment>IK自定义词典：校园外卖菜品名称</comment>\n  <entry key=\"ext_dict\">custom.dic</entry>\n  <entry key=\"ext_stopwords\"></entry>\n</properties>\n",
+        "equalsSubmittedConfiguration": true
+      }
+    }
+  },
+  "existingRocketMQ": [
+    {
+      "name": "rocketmq-lab-20261128-namesrv-1",
+      "state": "running",
+      "restartCount": 0
+    },
+    {
+      "name": "rocketmq-lab-20261128-broker-1",
+      "state": "running",
+      "restartCount": 0
+    },
+    {
+      "name": "rocketmq-lab-20261128-dashboard-1",
+      "state": "running",
+      "restartCount": 0
+    }
+  ],
+  "keeperState": "running",
+  "imageProvenanceFiles": [
+    "elasticsearch-image-provenance.json",
+    "kibana-image-provenance.json"
+  ],
+  "checks": [
+    {
+      "check": "ik-sync-lab-20261211-es running and healthy",
+      "passed": true
+    },
+    {
+      "check": "ik-sync-lab-20261211-es task label",
+      "passed": true
+    },
+    {
+      "check": "ik-sync-lab-20261211-kibana running and healthy",
+      "passed": true
+    },
+    {
+      "check": "ik-sync-lab-20261211-kibana task label",
+      "passed": true
+    },
+    {
+      "check": "ik-sync-lab-20261211-mysql running and healthy",
+      "passed": true
+    },
+    {
+      "check": "ik-sync-lab-20261211-mysql task label",
+      "passed": true
+    },
+    {
+      "check": "Elasticsearch version 8.17.0",
+      "passed": true
+    },
+    {
+      "check": "Kibana version 8.17.0",
+      "passed": true
+    },
+    {
+      "check": "Live _nodes/plugins reports analysis-ik 8.17.0",
+      "passed": true
+    },
+    {
+      "check": "custom.dic equals submitted configuration byte for byte",
+      "passed": true
+    },
+    {
+      "check": "IKAnalyzer.cfg.xml equals submitted configuration byte for byte",
+      "passed": true
+    },
+    {
+      "check": "Official main.dic unchanged",
+      "passed": true
+    },
+    {
+      "check": "Official main.dic does not contain 螺蛳粉",
+      "passed": true
+    },
+    {
+      "check": "Explicit WSL JDK 21",
+      "passed": true
+    },
+    {
+      "check": "Maven 3.9.9",
+      "passed": true
+    },
+    {
+      "check": "Existing RocketMQ deployment remains running",
+      "passed": true
+    },
+    {
+      "check": "Existing WSL keeper running",
+      "passed": true
+    },
+    {
+      "check": "elasticsearch official manifest/config and current Docker content verification",
+      "passed": true
+    },
+    {
+      "check": "kibana official manifest/config and current Docker content verification",
+      "passed": true
+    }
+  ]
+}
